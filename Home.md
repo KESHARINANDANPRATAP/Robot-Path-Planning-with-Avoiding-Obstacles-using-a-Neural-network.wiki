@@ -9,7 +9,7 @@ So, the Trig pin of HC-SR04 is made high for at least 10 us. A sonic beam is tra
 The signal then hits the surface and return back and captured by the receiver Echo pin of HC-SR04. The Echo pin had already made high at the time sending high.</p>
 <p>
 <h1>Components Required</h1><hr>
-Arduino NANO or Uno (any version) <br>
+Arduino Uno<br>
 HC-SR04 Ultrasonic Sensor <br>
 LM298N Motor Driver Module <br>
 5V DC Motors <br>
